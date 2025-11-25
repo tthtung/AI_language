@@ -1,0 +1,17 @@
+[TOXIC_001] Mày đúng là đồ [insult_term], nói chuyện khó nghe thật sự.
+[TOXIC_002] Thái độ kiểu này thì chỉ có [insult_term] mới làm vậy.
+[TOXIC_003] Đừng có hành xử như một [toxic_behavior], được không?
+[TOXIC_004] Tao không muốn nói chuyện với loại [insult_placeholder] như mày.
+[TOXIC_005] Đọc comment của mày mà cảm giác như đang nói chuyện với [low_intelligence_term].
+[TOXIC_006] Mày im được chưa? Nghe phiền như [annoying_placeholder].
+[TOXIC_007] Hầu như câu nào của mày cũng đầy vibe [toxic_energy].
+[TOXIC_008] Mày cư xử chẳng khác gì một [rude_person_type].
+[TOXIC_009] Tư duy kiểu [negative_trait] vậy mà cũng lên mạng cãi nhau.
+[TOXIC_010] Đây là lần thứ n tao phải chịu đựng kiểu nói chuyện [hostile_tone] của mày.
+[TOXIC_011] Nếu mày tiếp tục thái độ [aggressive_placeholder], tao out chat.
+[TOXIC_012] Không ai muốn giao tiếp với người luôn toát ra sự [toxic_pattern] như mày.
+[TOXIC_013] Góp ý chút: nói chuyện bớt kiểu [condescending_style] lại đi.
+[TOXIC_014] Mày đang tỏ ra [disrespectful_pattern] với mọi người đấy.
+[TOXIC_015] Mày nên xem lại bản thân, thái độ [nasty_behavior] này hại mày nhiều hơn lợi.
+...
+(≈150 dòng, nếu bạn muốn thêm t bảo)
